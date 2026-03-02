@@ -1,0 +1,36 @@
+{
+  "name": "mk340-nextplay",
+  "version": "1.0.0",
+  "description": "MK340 workshop project: NextPlay UX website built with Next.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BU-Pacharapol-Ardsang/MK340-XBOX.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BU-Pacharapol-Ardsang/MK340-XBOX/issues"
+  },
+  "homepage": "https://github.com/BU-Pacharapol-Ardsang/MK340-XBOX#readme",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.3",
+    "eslint-config-next": "^16.1.6",
+    "typescript": "^5.9.3"
+  }
+}
